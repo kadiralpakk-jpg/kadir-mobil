@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1220">
+  <title>KADİR MOBİL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <h1>⚡ KADİR MOBİL</h1>
+      <p>Kişisel Yönetim Merkezi</p>
+    </div>
+    <button class="icon-button" type="button" onclick="goHome()" aria-label="Ana sayfa">⌂</button>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>Hoş geldin</h2>
+      <p>Finansını, hedeflerini ve günlük araçlarını tek yerden yönet.</p>
+    </section>
+
+    <nav class="module-grid" aria-label="Modüller">
+      <button class="module-button" onclick="openModule('Tarım')"><span>🌱</span>Tarım</button>
+      <button class="module-button" onclick="openModule('Finans')"><span>💰</span>Finans</button>
+      <button class="module-button" onclick="openModule('Eğitim')"><span>📚</span>Eğitim</button>
+      <button class="module-button" onclick="openModule('Drone')"><span>🚁</span>Drone</button>
+      <button class="module-button" onclick="openModule('Günlük Yaşam')"><span>🏠</span>Günlük Yaşam</button>
+      <button class="module-button" onclick="openModule('Hesaplama')"><span>🧮</span>Hesaplama</button>
+    </nav>
+
+    <section id="content" class="content-panel" aria-live="polite">
+      <h2>KADİR MOBİL</h2>
+      <p>Başlamak için yukarıdan bir modül seç.</p>
+    </section>
+  </main>
+
+  <footer>Veriler bu cihazın tarayıcısında saklanır.</footer>
+
+  <!-- PDF.js: banka ekstresi PDF metnini cihazda okumak için -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
